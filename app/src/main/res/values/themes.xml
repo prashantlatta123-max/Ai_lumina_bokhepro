@@ -1,0 +1,6 @@
+<resources>
+    <style name="Theme.LuminaBokehPro" parent="android:Theme.Material.NoActionBar">
+        <item name="android:statusBarColor">#0A0A0C</item>
+        <item name="android:navigationBarColor">#0A0A0C</item>
+    </style>
+</resources>

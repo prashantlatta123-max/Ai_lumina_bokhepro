@@ -1,0 +1,4 @@
+-keep class ai.onnxruntime.** { *; }
+-dontwarn ai.onnxruntime.**
+-keep class com.sarotech.luminabokeh.model.** { *; }
+-keep class com.google.mlkit.** { *; }
